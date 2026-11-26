@@ -1,0 +1,47 @@
+/* ProtoIPTV design tokens */
+:root {
+  --bg: #070b1a;
+  --bg-2: #0a1024;
+  --bg-3: #0e1532;
+  --surface: rgba(255, 255, 255, 0.035);
+  --surface-2: rgba(255, 255, 255, 0.06);
+  --surface-solid: #10173a;
+  --border: rgba(255, 255, 255, 0.09);
+  --border-strong: rgba(255, 255, 255, 0.16);
+
+  --text: #f5f7ff;
+  --text-2: #c3c9e6;
+  --muted: #8e97bd;
+
+  --violet: #7c5cff;
+  --violet-2: #9b7bff;
+  --violet-3: #5b3df0;
+  --cyan: #22d3ee;
+  --wa: #25d366;
+  --wa-dark: #1da851;
+  --warn: #fbbf24;
+  --danger: #f87171;
+
+  --grad: linear-gradient(135deg, var(--violet) 0%, #5d7bff 55%, var(--cyan) 100%);
+  --grad-text: linear-gradient(90deg, var(--violet-2), var(--cyan));
+  --glow: 0 10px 40px -10px rgba(124, 92, 255, 0.55);
+
+  --font-sans: var(--font-inter), system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --font-display: var(--font-sora), var(--font-sans);
+
+  --r-sm: 10px;
+  --r: 16px;
+  --r-lg: 22px;
+  --r-xl: 30px;
+  --r-pill: 999px;
+
+  --container: 1200px;
+  --gutter: 20px;
+  --header-h: 72px;
+
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --dur: 0.5s;
+  --dur-fast: 0.18s;
+
+  color-scheme: dark;
+}

@@ -1,0 +1,18 @@
+{
+  "style": "Premium streaming-technology art direction for the ProtoIPTV brand. Deep midnight-navy background (#070b1a to #160f3f), electric violet (#7c5cff) and cyan (#22d3ee) accent lighting, subtle glass surfaces, soft volumetric glow, clean modern composition, photorealistic 3D render quality. No text, no logos, no watermarks, no real brand marks, no recognisable people, no copyrighted characters, no league or broadcaster branding, no real TV programmes on screens (use abstract coloured UI tiles instead).",
+  "images": [
+    { "out": "public/images/hero/hero-screen.webp", "width": 1200, "height": 960, "prompt": "A sleek wall-mounted flat-screen TV in a dim modern living room, the screen showing an abstract streaming interface of colourful rounded tiles and a featured banner, violet and cyan ambient glow behind the TV." },
+    { "out": "public/images/sections/experience.webp", "width": 1200, "height": 900, "prompt": "A television and a smartphone side by side on a dark surface, both showing the same abstract tile-based streaming interface, soft violet rim light." },
+    { "out": "public/images/sections/entertainment.webp", "width": 1200, "height": 900, "prompt": "An abstract wall of glowing rounded content tiles in violet, cyan and magenta gradients receding into darkness, suggesting a large entertainment catalog." },
+    { "out": "public/images/sports/football.webp", "width": 1200, "height": 900, "prompt": "A plain white football resting on floodlit grass of an empty stadium pitch at night, generic stadium, no logos or advertising boards, violet and cyan light haze." },
+    { "out": "public/images/sports/basketball.webp", "width": 1200, "height": 900, "prompt": "A basketball dropping through a hoop in an empty dark arena, generic court, dramatic violet spotlight, no logos." },
+    { "out": "public/images/sports/motorsport.webp", "width": 1200, "height": 900, "prompt": "A generic unbranded race car blurred with motion on a night circuit, cyan and violet light trails, no sponsor logos or numbers." },
+    { "out": "public/images/sports/tennis.webp", "width": 1200, "height": 900, "prompt": "A tennis ball on the baseline of a hard court under night lights, generic court with no branding, cool violet tones." },
+    { "out": "public/images/sports/combat.webp", "width": 1200, "height": 900, "prompt": "An empty boxing ring under a single spotlight, ropes glowing faintly violet and cyan, smoky atmosphere, no people, no branding." },
+    { "out": "public/images/sports/more.webp", "width": 1200, "height": 900, "prompt": "A still life of generic sports equipment — cricket ball, rugby ball, cycling helmet — arranged on a dark reflective surface with violet and cyan rim light, no logos." },
+    { "out": "public/images/blog/choose-plan.webp", "width": 1200, "height": 800, "prompt": "Three floating frosted-glass cards of different heights on a deep navy background, the middle one glowing with a violet-to-cyan edge, abstract, no text." },
+    { "out": "public/images/blog/network.webp", "width": 1200, "height": 800, "prompt": "A modern home Wi-Fi router emitting soft glowing signal waves toward a TV in a dark room, violet and cyan light, no brand marks." },
+    { "out": "public/images/blog/epg.webp", "width": 1200, "height": 800, "prompt": "An abstract TV programme-guide grid of glowing rounded bars on a dark screen, one bar highlighted in violet-to-cyan gradient, no readable text." },
+    { "out": "public/images/blog/login-types.webp", "width": 1200, "height": 800, "prompt": "Two floating frosted-glass login panels connected by a dotted glowing line on a deep navy background, abstract input fields, no readable text." }
+  ]
+}
