@@ -212,6 +212,9 @@
   transition: border-color 0.3s, background 0.3s;
 }
 .site-header.is-scrolled { border-bottom-color: var(--border); background: rgba(7, 11, 26, 0.9); }
+/* A backdrop-filter on the header becomes the containing block of the fixed mobile menu and clips it
+   to the header's height (seen on iPhone Safari). While the menu is open: no filter, solid background. */
+.site-header.menu-open, .site-header.menu-open.is-scrolled { backdrop-filter: none; -webkit-backdrop-filter: none; background: #070b1a; }
 .site-header__inner { display: flex; align-items: center; justify-content: space-between; gap: 20px; height: var(--header-h); }
 
 .logo { display: inline-flex; align-items: center; gap: 11px; font-family: var(--font-display); font-weight: 800; letter-spacing: 0.06em; font-size: 1.2rem; }
@@ -263,8 +266,7 @@
   position: fixed;
   inset: var(--header-h) 0 0 0;
   z-index: 99;
-  background: rgba(7, 11, 26, 0.97);
-  backdrop-filter: blur(10px);
+  background: #070b1a;
   padding: 20px var(--gutter) 40px;
   overflow-y: auto;
   opacity: 0;

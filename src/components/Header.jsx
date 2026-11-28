@@ -46,7 +46,7 @@ export default function Header() {
   }, [open]);
 
   return (
-    <header className={`site-header${scrolled ? ' is-scrolled' : ''}`}>
+    <header className={`site-header${scrolled ? ' is-scrolled' : ''}${open ? ' menu-open' : ''}`}>
       <div className="container site-header__inner">
         <Logo onNavigate={() => setOpen(false)} />
         <nav aria-label="Main">
